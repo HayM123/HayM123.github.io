@@ -4,3 +4,22 @@ body {
 	margin: 0 auto;
 	background-color: lightgray;
 }
+
+h1 {
+	text-align: center;
+}
+
+.full-img {
+	position: relative;
+	display: black;
+	width: 643px;
+	height: 483px;
+	margin-bottom: 2px;
+}
+.overlay (
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 643px;
+	height: 483px;
+}
