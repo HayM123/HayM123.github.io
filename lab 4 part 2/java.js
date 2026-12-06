@@ -10,6 +10,7 @@ const images = [
 	{ filename: "pic4.jpg", alt: "Section of a wall from a pharaoh's tomb" },
 	{ filename: "pic5.jpg", alt: "Large moth on a leaf" },
 ];
+const baseURL
 for (const image of images) {
 	const newImage = document.createElement("img");
 	newImage.src = `${baseURL}${image.filename}`;
