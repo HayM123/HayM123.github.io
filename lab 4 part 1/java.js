@@ -13,3 +13,9 @@ function randomValueFromArray(array) {
 const characters = ["Willy the Goblin", "Big Daddy", "Father Christmas"];
 const places = ["the soup kitchen", "Disneyland", "the Wthite House"];
 const events = ["spontaneously combusted", "melted into a puddle on the sidewalk", "turned into a slug and slithered away",];
+
+function returnRandomStoryString() {
+	const randomCharacter = randomValueFromArray(characters);
+	const randomPlace = randomValueFromArray(places);
+	const randomEvent = randomValueFromArray(events);
+
