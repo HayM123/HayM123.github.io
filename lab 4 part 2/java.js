@@ -18,3 +18,9 @@ for (const image of images) {
 	newImage.tabIndex = "0";
 	thumbBar.appendChild(newImage);
 	newImage.addEventListener("click", updateDisplayedImage);
+	newImage.addEventListener("keydown", (e) => {
+		if (.code === "Enter") {
+			updateDisplayedImage(e);
+		}
+	}};
+}
