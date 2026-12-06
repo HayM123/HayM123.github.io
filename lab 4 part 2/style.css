@@ -44,3 +44,12 @@ button:focus {
 	gap: 2px;
 	cursor: pointer;
 }
+.thumb-bar img {
+	display: block;
+	width: 100px;
+	flex: 1;
+}
+.thumb-bar img:hover,
+.thumb-bar img:focus {
+	outline: 2px solid blue;
+}
