@@ -24,3 +24,13 @@ for (const image of images) {
 		}
 	}};
 }
+Function updateDisplayedImage(e) {
+	displayedImage.src = e.target.src;
+	displayedImage.alt = e.target.alt;
+}
+btn.addEventListener("click", () => {
+	if (btn.classlist.contains("dark")) {
+		btn.text.Content - "Lighten";
+	overlay.style.backgroundColor = "rgb(0 0 0 / 0.5)";} 
+	else {
+		
