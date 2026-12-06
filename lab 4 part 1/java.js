@@ -41,3 +41,7 @@ function generateStory() {
 		newStory = newStory.replace("94 Fahrenheit", temperature);
 	}
 	
+	story.textContent = newStory;
+	story.Style.visibility = "visible";
+}
+	
