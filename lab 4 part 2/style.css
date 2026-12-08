@@ -1,6 +1,6 @@
 body {
 	font-family: sans-serif;
-	width: 643px;
+	width: 640px;
 	margin: 0 auto;
 	background-color: lightgray;
 }
@@ -11,12 +11,12 @@ h1 {
 
 .full-img {
 	position: relative;
-	display: black;
+	display: block;
 	width: 643px;
 	height: 483px;
 	margin-bottom: 2px;
 }
-.overlay (
+.overlay {
 	position: absolute;
 	top: 0;
 	left: 0;
