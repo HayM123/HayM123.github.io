@@ -16,3 +16,7 @@ const form = document.querySelector('.comment-form');
 const nameField = document.querySelector('#name');
 const commentField = document.querySelector('#comment');
 const list = document.querySelector('.comment-container');
+form.onsubmit = function(e) {
+  e.preventDefault();
+  submitComment();
+};
